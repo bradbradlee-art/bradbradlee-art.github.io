@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="BPLUS FACTORY">
+  <rect width="64" height="64" rx="12" fill="#1c1c1e"/>
+  <path fill="#dcdcdc" fill-rule="evenodd" d="
+    M10 12 h9 v13 l7.5 -10 l8.5 10 l7.5 -10 l8.5 10 h3.5 v32 h-44 z
+    M31.5 28.5 a8.5 8.5 0 1 0 0.01 0 z"/>
+  <path fill="#b32d2d" d="M45 24 h2.6 v4.4 H52 v2.6 h-4.4 V35.4 H45 V31 h-4.4 v-2.6 H45z"/>
+</svg>
