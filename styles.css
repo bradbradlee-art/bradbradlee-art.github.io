@@ -714,6 +714,7 @@ h1, h2 { text-wrap: balance; }
   color: var(--accent);
   letter-spacing: 0.08em;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 .credit-name { font-size: 13.5px; color: var(--paper); }
 .credit-role {
