@@ -426,7 +426,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.28; let
   color: var(--dim-2);
   text-align: right;
 }
-.work-card.is-text .work-body { padding-top: 14px; }
+.work-card.is-text .work-body { padding-top: 14px; flex: 1 1 auto; }
 .work-card.is-text .work-link { margin-top: auto; }
 
 .thumb {
@@ -499,7 +499,11 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.28; let
   color: #f0dede;
 }
 
-.work-body { padding: 26px clamp(20px, 2.4vw, 28px) 28px; }
+.work-body {
+  padding: 26px clamp(20px, 2.4vw, 28px) 28px;
+  display: flex;
+  flex-direction: column;
+}
 .work-body h3 {
   font-size: clamp(19px, 2vw, 23px);
   margin-bottom: 8px;
@@ -521,6 +525,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.28; let
   color: var(--dim-2);
   border-top: 1px solid var(--line-soft);
   padding-top: 14px;
+  margin-top: auto;
   display: flex; align-items: center; gap: 8px;
 }
 .work-link::before {
