@@ -51,6 +51,13 @@ bplusfactory-site/
 - GitHub Pages(무료 호스팅)로 공개합니다: 저장소 `bradbradlee-art/bradbradlee-art.github.io`, 주소 `https://bradbradlee-art.github.io`
 - 웹 루트에 `index.html`이 오도록 이 폴더의 파일을 그대로 올립니다.
 
+## 검색 수집 설정
+
+- `37aa629b2376ef61f435407cf4e9b31d.txt` — IndexNow 키 파일입니다. **지우지 마세요.** 이 파일이 있어야 Bing·네이버·Yandex에 변경 URL을 바로 알릴 수 있습니다.
+  - 알림 보내기(예시): `curl "https://www.bing.com/indexnow?url=https://bradbradlee-art.github.io/&key=37aa629b2376ef61f435407cf4e9b31d"`
+  - 페이지가 바뀌면 위 주소의 `url=` 값만 바꿔 보내면 됩니다(네이버: `https://searchadvisor.naver.com/indexnow`, 공용: `https://api.indexnow.org/indexnow`).
+- `google10402e59d977cbbe.html`은 구글 서치 콘소 소유확인 파일, `naver-site-verification` 메타태그는 네이버 서치어드바이저 소유확인 값입니다. 둘 다 삭제하면 소유확인이 풀립니다.
+
 ## 참고
 
 - 사업장 주소, 개인 휴대폰 번호, 생년월일은 사이트에 넣지 않았습니다. 공개 정보는 상호·대표·사업자등록번호·이메일(`bplus24@naver.com`)뿐입니다.
