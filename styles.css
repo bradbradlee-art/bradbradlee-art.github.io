@@ -1129,13 +1129,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.28; let
 }
 
 /* 아주 좁은 화면(폴드 커버·소형폰) */
-@media (max-width: 380px) {
-  :root { --pad: 18px; }
-  .hero-title { font-size: clamp(23px, 7vw, 27px); }
-  .hero-lead { font-size: 14.5px; }
-  .section-head h2 { font-size: 23px; }
-  .work-card.is-text .work-head { padding-top: 20px; }
-}
 
 /* ---------- 18. Motion & print ---------- */
 @media (prefers-reduced-motion: reduce) {
@@ -1156,4 +1149,183 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.28; let
   .hero { min-height: auto; padding-block: 24px; }
   .hero-title, h2, h3 { color: #111; }
   .section-lead, .field-card p, .work-desc, .process p { color: #333; }
+}
+
+/* ---------- 19. Mobile optimization (≤560px phones) ---------- */
+@media (max-width: 560px) {
+  :root {
+    --pad: 20px;
+    --sec-y: clamp(48px, 12vw, 72px);
+  }
+
+  /* --- 헤더 --- */
+  .site-header { padding-block: 13px; }
+  .site-header.is-solid { padding-block: 10px; }
+  .header-inner { gap: 12px; }
+  .brand { gap: 10px; }
+  .brand-mark { width: 32px; height: 32px; border-radius: 6px; }
+  .brand-name { font-size: 15px; }
+  .brand-latin { font-size: 8px; letter-spacing: 0.22em; margin-top: 2px; }
+  .nav-toggle { width: 40px; height: 40px; }
+  .nav-toggle span { width: 16px; }
+  .nav-toggle span:nth-child(1) { top: 14px; }
+  .nav-toggle span:nth-child(2) { top: 19.5px; }
+  .nav-toggle span:nth-child(3) { top: 25px; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(1),
+  .nav-toggle[aria-expanded="true"] span:nth-child(3) { top: 19.5px; }
+  .nav { margin-top: 58px; }
+  .nav a { padding: 14px 0; font-size: 14.5px; }
+
+  /* --- 히어로 --- */
+  .hero { min-height: auto; padding-block: 96px 64px; }
+  .eyebrow { font-size: 10px; letter-spacing: 0.16em; margin-bottom: 14px; }
+  .hero-title { font-size: clamp(24px, 7.1vw, 29px); line-height: 1.28; margin-bottom: 20px; }
+  .hero-lead { font-size: 14.5px; line-height: 1.78; margin-bottom: 28px; max-width: none; }
+  .hero-actions { gap: 10px; margin-bottom: 40px; }
+  .hero-actions .btn { padding: 15px 18px; font-size: 13.5px; flex: 1 1 100%; }
+  .hero-stats { max-width: none; }
+  .hero-stats > div { padding: 16px 12px; }
+  .hero-stats dt { font-size: 10.5px; margin-bottom: 8px; }
+  .hero-stats dd { font-size: 25px; }
+  .stats-note { font-size: 10.5px; line-height: 1.7; }
+
+  /* --- 섹션 공통 --- */
+  .section-head { margin-bottom: 28px; }
+  .section-head h2 { font-size: clamp(23px, 6.4vw, 29px); line-height: 1.34; margin-bottom: 14px; }
+  .section-lead { font-size: 14px; line-height: 1.75; }
+
+  /* --- 제작 분야 --- */
+  .field-grid { grid-template-columns: 1fr; }
+  .field-card { padding: 22px 18px; }
+  .field-no { margin-bottom: 14px; }
+  .field-card h3 { font-size: 19px; margin-bottom: 10px; }
+  .field-card p { font-size: 13.5px; margin-bottom: 16px; }
+  .field-card li { font-size: 12.5px; line-height: 1.9; }
+
+  /* --- 주요 작업 --- */
+  .feature { padding: 12px; gap: 20px; margin-bottom: 24px; }
+  .feature-badge { font-size: 9.5px; left: 10px; top: 10px; }
+  .feature-play span { width: 58px; height: 58px; }
+  .feature-play span::before { border-left-width: 13px; border-top-width: 8px; border-bottom-width: 8px; }
+  .feature-info h3 { font-size: 20px; margin-bottom: 12px; }
+  .feature-desc { font-size: 13.5px; line-height: 1.75; margin-bottom: 18px; }
+  .feature-meta { gap: 8px; margin-bottom: 20px; }
+  .feature-meta > div { grid-template-columns: 62px 1fr; gap: 10px; }
+  .feature-meta dt { font-size: 10px; }
+  .feature-meta dd { font-size: 12.5px; }
+  .feature-link { width: 100%; padding: 14px 20px; }
+
+  .work-grid { grid-template-columns: 1fr; gap: 16px; }
+  .thumb { aspect-ratio: 16 / 10; }
+  .work-head { padding: 18px 18px 0; }
+  .work-no { font-size: 21px; }
+  .work-cat { font-size: 9.5px; letter-spacing: 0.14em; }
+  .work-body { padding: 18px 18px 20px; }
+  .work-card.is-text .work-body { padding-top: 12px; }
+  .work-body h3 { font-size: 18.5px; }
+  .work-sub { font-size: 12px; margin-bottom: 10px; }
+  .work-desc { font-size: 13.5px; line-height: 1.75; margin-bottom: 14px; }
+  .work-link { font-size: 12px; padding-top: 12px; min-height: 38px; align-items: center; }
+
+  /* --- 크레딧 --- */
+  .credits { margin-top: 44px; padding-top: 28px; }
+  .credits-head h3 { font-size: 20px; margin-bottom: 18px; }
+  .credit-list { grid-template-columns: 1fr; }
+  .credit-list li { grid-template-columns: 46px 1fr; padding-block: 11px; }
+  .credit-year { font-size: 11px; }
+  .credit-name { font-size: 14px; }
+  .credit-role { font-size: 11.5px; }
+  .credits-note { font-size: 11.5px; }
+
+  /* --- 현장 스케치 --- */
+  .gallery-grid { gap: 12px; }
+  .shot figcaption { grid-template-columns: 28px 1fr; gap: 10px; padding: 14px 16px 18px; }
+  .shot figcaption p { font-size: 12px; }
+
+  /* --- 진행 방식 --- */
+  .process { grid-template-columns: 1fr; }
+  .process li { padding: 20px 18px; }
+  .step { margin-bottom: 12px; }
+
+  /* --- 회사 소개 --- */
+  .about-mark { padding: 16px; }
+  .about-text h2 { font-size: clamp(22px, 6.2vw, 28px); margin-bottom: 18px; }
+  .about-points { gap: 14px; }
+  .about-points li { font-size: 13.5px; }
+
+  /* --- 대표진 --- */
+  .team-body { padding: 22px 18px; }
+  .team-body h3 { font-size: 22px; }
+  .team-line { font-size: 13.5px; }
+  .team-dl { grid-template-columns: 1fr; gap: 14px; }
+  .team-dl > div { grid-template-columns: 54px 1fr; gap: 10px; }
+  .team-dl dd { font-size: 12.5px; }
+  .team-work { grid-template-columns: 1fr; }
+  .team-work li { grid-template-columns: 54px 1fr; gap: 3px 10px; padding-block: 9px; }
+  .tw-cat { font-size: 9px; padding: 1px 5px; }
+  .team-work span:not(.tw-cat) { font-size: 13px; }
+  .team-work em { font-size: 11px; }
+
+  /* --- 보유 자격: 표를 세로 카드형으로 --- */
+  .cred-table,
+  .cred-table tbody,
+  .cred-table tr,
+  .cred-table th,
+  .cred-table td { display: block; width: 100%; }
+  .cred-table tr { border-bottom: 1px solid var(--line-soft); }
+  .cred-table tr:last-child { border-bottom: 0; }
+  .cred-table th {
+    width: auto;
+    border-bottom: 0;
+    background: transparent;
+    padding: 14px 16px 3px;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--dim-2);
+  }
+  .cred-table td {
+    padding: 0 16px 14px;
+    font-size: 13.5px;
+    line-height: 1.65;
+  }
+  .cred-table tr:last-child th,
+  .cred-table tr:last-child td { border-bottom: 0; }
+  .tag { margin-left: 6px; }
+  .cred-note { padding: 14px 16px 18px; }
+
+  /* --- 문의 --- */
+  .contact-inner { gap: 30px; }
+  .contact-copy h2 { font-size: clamp(22px, 6.2vw, 28px); margin-bottom: 16px; }
+  .contact-lead { font-size: 14px; margin-bottom: 26px; }
+  .contact-list { gap: 18px; }
+  .contact-list dd { font-size: 14.5px; }
+  .contact-form { padding: 20px 16px; gap: 16px; }
+  .field input, .field select, .field textarea { font-size: 16px; padding: 13px 12px; }
+  .btn { min-height: 46px; }
+
+  /* --- 푸터 --- */
+  .site-footer { padding-block: 36px 28px; }
+  .footer-inner { gap: 18px; }
+  .footer-brand img { width: 26px; }
+  .footer-name { font-size: 15px; }
+  .footer-desc { font-size: 11.5px; line-height: 1.7; }
+  .footer-info p { font-size: 11.5px; }
+  .footer-end p { font-size: 11px; }
+  .footer-info a { display: inline-block; padding-block: 6px; }
+}
+
+/* --- 아주 좁은 화면 (폴드 커버 340px 전후) --- */
+@media (max-width: 380px) {
+  :root { --pad: 16px; }
+  .hero-title { font-size: 23px; }
+  .hero-stats dd { font-size: 23px; }
+  .brand-name { font-size: 14px; }
+  .brand-latin { font-size: 7.5px; }
+  .hero-lead { font-size: 14px; }
+  .section-head h2 { font-size: 22px; }
+  .work-head { padding: 16px 16px 0; }
+  .work-body { padding: 16px 16px 18px; }
+  .field-card { padding: 20px 16px; }
+  .team-body { padding: 20px 16px; }
+  .credit-list li { grid-template-columns: 42px 1fr; }
 }
