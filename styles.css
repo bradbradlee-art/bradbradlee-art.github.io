@@ -777,6 +777,57 @@ h1, h2 { text-wrap: balance; }
   font-size: 9.5px;
 }
 
+/* ---------- 11c. Method (제작 원칙) ---------- */
+.method { border-top: 1px solid var(--line-soft); }
+.method-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line-soft);
+  border: 1px solid var(--line-soft);
+}
+.method-card {
+  background: var(--ink);
+  padding: clamp(24px, 2.6vw, 34px);
+  transition: background 0.35s var(--ease);
+}
+.method-card:hover { background: var(--ink-3); }
+.method-no {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+.method-card h3 {
+  font-size: clamp(16.5px, 1.4vw, 19px);
+  margin-bottom: 10px;
+}
+.method-card p {
+  font-size: 13px;
+  color: var(--paper-dim);
+  line-height: 1.85;
+}
+.method-out {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line-soft);
+  font-size: 11px;
+  color: var(--dim);
+  letter-spacing: 0.01em;
+}
+.method-out::before { content: "\2192  "; color: var(--accent); }
+.method-note {
+  margin-top: 16px;
+  font-size: 10.5px;
+  color: var(--dim-2);
+  line-height: 1.8;
+}
+
+@media (max-width: 760px) {
+  .method-grid { grid-template-columns: 1fr; }
+}
+
 /* ---------- 11b. Gallery ---------- */
 .gallery { border-top: 1px solid var(--line-soft); }
 .gallery-grid {
@@ -1316,6 +1367,13 @@ h1, h2 { text-wrap: balance; }
   .process { grid-template-columns: 1fr; }
   .process li { padding: 20px 18px; }
   .step { margin-bottom: 12px; }
+
+  /* --- 제작 원칙 --- */
+  .method-card { padding: 20px 17px; }
+  .method-no { margin-bottom: 10px; }
+  .method-card h3 { font-size: 16px; }
+  .method-card p { font-size: 12.5px; }
+  .method-out { font-size: 10.5px; margin-top: 13px; padding-top: 10px; }
 
   /* --- 회사 소개 --- */
   .about-mark { padding: 16px; }
