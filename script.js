@@ -160,4 +160,19 @@
       media.appendChild(iframe);
     });
   }
+
+  /* ---------- 7. 대표진 프로필 접기/펼치기 ---------- */
+  document.querySelectorAll(".team-toggle").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var card = btn.closest(".team-card");
+      if (!card) return;
+
+      var open = !card.classList.contains("is-open");
+      card.classList.toggle("is-open", open);
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+
+      var label = btn.querySelector(".tt-label");
+      if (label) label.textContent = open ? "이력 접기" : "주요 이력 보기";
+    });
+  });
 })();

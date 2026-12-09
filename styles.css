@@ -1038,6 +1038,65 @@ h1, h2 { text-wrap: balance; }
   .team-dl > div { grid-template-columns: 56px 1fr; }
 }
 
+/* 대표진 프로필 접기/펼치기 */
+.team-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 15px;
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+  color: var(--paper-dim);
+  background: transparent;
+  border: 1px solid var(--line-soft);
+  transition: color 0.3s var(--ease), border-color 0.3s var(--ease), background 0.3s var(--ease);
+}
+.team-toggle:hover {
+  color: var(--paper);
+  border-color: var(--line);
+  background: rgba(229, 229, 229, 0.03);
+}
+.tt-icon {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.35s var(--ease);
+}
+.team-card.is-open .tt-icon { transform: translateY(2px) rotate(-135deg); }
+
+/* 접힌 상태: 높이 0으로 접고, 펼치면 부드럽게 열린다 */
+.team-more {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  transition: grid-template-rows 0.45s var(--ease), opacity 0.3s var(--ease),
+    visibility 0s linear 0.45s;
+}
+.team-more-inner { min-height: 0; overflow: hidden; }
+.team-more .team-dl { padding-top: 22px; }
+.team-card.is-open .team-more {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+  transition: grid-template-rows 0.45s var(--ease), opacity 0.35s var(--ease) 0.08s,
+    visibility 0s;
+}
+
+@media (max-width: 640px) {
+  .team-toggle {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding: 11px 14px;
+  }
+  .team-more .team-dl { padding-top: 18px; }
+}
+
 /* ---------- 14. Credentials ---------- */
 .cred-wrap { border: 1px solid var(--line-soft); }
 .cred-table th,
