@@ -1330,6 +1330,13 @@ h1, h2 { text-wrap: balance; }
   .hero { min-height: auto; padding-block: 24px; }
   .hero-title, h2, h3 { color: #111; }
   .section-lead, .field-card p, .work-desc, .process p { color: #333; }
+  /* 인쇄·PDF 저장 시에는 대표진 상세 이력을 모두 펼쳐 둔다 */
+  .team-toggle { display: none !important; }
+  .team-more {
+    grid-template-rows: 1fr !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
 }
 
 /* ---------- 19. Mobile optimization (≤560px phones) ---------- */
