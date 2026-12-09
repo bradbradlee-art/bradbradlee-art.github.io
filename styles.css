@@ -45,6 +45,9 @@ body {
   letter-spacing: -0.01em;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  /* 한글은 단어 단위로 끊어 읽히도록 */
+  word-break: keep-all;
+  overflow-wrap: break-word;
 }
 
 img { max-width: 100%; display: block; height: auto; }
@@ -107,7 +110,7 @@ table { border-collapse: collapse; width: 100%; }
   margin-bottom: 22px;
 }
 
-h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.28; letter-spacing: -0.02em; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.28; letter-spacing: -0.02em; word-break: keep-all; }
 
 .section-head { max-width: 760px; margin-bottom: clamp(40px, 6vw, 76px); }
 .section-head h2 {
@@ -256,14 +259,14 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.28; let
   position: relative;
 }
 .hero-title em::after {
-  content: ""; position: absolute; left: -2px; right: -2px; bottom: 6px;
-  height: 10px; background: var(--accent-soft); z-index: -1;
+  content: ""; position: absolute; left: -2px; right: -2px; bottom: 0.07em;
+  height: 0.14em; background: var(--accent-soft); z-index: -1;
 }
 .hero-lead {
   max-width: 46ch;
   color: var(--paper-dim);
   font-size: clamp(15px, 1.7vw, 18px);
-  line-height: 1.9;
+  line-height: 1.85;
   margin-bottom: 42px;
 }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: clamp(56px, 8vw, 96px); }
@@ -1097,7 +1100,25 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.28; let
 @media (max-width: 620px) {
   body { font-size: 15px; }
   .hero { min-height: 92svh; }
-  .hero-title { font-size: clamp(32px, 9vw, 44px); }
+  .hero-title {
+    font-size: clamp(25px, 7.4vw, 33px);
+    line-height: 1.26;
+    letter-spacing: -0.03em;
+    margin-bottom: 22px;
+  }
+  /* 좁은 화면에서는 3줄로 고정: 이야기를 / 화면으로 / 끝까지 완성합니다 */
+  .hero-title br { display: none; }
+  .hero-title .ht-a,
+  .hero-title .ht-b,
+  .hero-title .ht-c { display: block; }
+  .hero-lead {
+    font-size: 15px;
+    line-height: 1.78;
+    margin-bottom: 32px;
+    max-width: none;
+  }
+  .section-head h2 { font-size: clamp(24px, 6.6vw, 31px); line-height: 1.34; }
+  .section-lead { font-size: 14.5px; line-height: 1.78; }
   .hero-actions .btn { flex: 1 1 auto; }
   .hero-stats > div { padding: 20px 16px; }
   .process { grid-template-columns: 1fr; }
@@ -1105,6 +1126,15 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.28; let
   .credit-list li { grid-template-columns: 56px 1fr; }
   .scroll-hint { display: none; }
   .field-card { padding: 26px 22px; }
+}
+
+/* 아주 좁은 화면(폴드 커버·소형폰) */
+@media (max-width: 380px) {
+  :root { --pad: 18px; }
+  .hero-title { font-size: clamp(23px, 7vw, 27px); }
+  .hero-lead { font-size: 14.5px; }
+  .section-head h2 { font-size: 23px; }
+  .work-card.is-text .work-head { padding-top: 20px; }
 }
 
 /* ---------- 18. Motion & print ---------- */
