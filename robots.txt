@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# 검색 로봇 수집 정책
+# - 전체 페이지 수집 허용
+# - 사이트맵 위치 안내
+
+Sitemap: https://bradbradlee-art.github.io/sitemap.xml
