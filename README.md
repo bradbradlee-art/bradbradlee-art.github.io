@@ -56,7 +56,7 @@ bplusfactory-site/
 - `37aa629b2376ef61f435407cf4e9b31d.txt` — IndexNow 키 파일입니다. **지우지 마세요.** 이 파일이 있어야 Bing·네이버·Yandex에 변경 URL을 바로 알릴 수 있습니다.
   - 알림 보내기(예시): `curl "https://www.bing.com/indexnow?url=https://bradbradlee-art.github.io/&key=37aa629b2376ef61f435407cf4e9b31d"`
   - 페이지가 바뀌면 위 주소의 `url=` 값만 바꿔 보내면 됩니다(네이버: `https://searchadvisor.naver.com/indexnow`, 공용: `https://api.indexnow.org/indexnow`).
-- `google10402e59d977cbbe.html`은 구글 서치 콘소 소유확인 파일, `naver-site-verification` 메타태그는 네이버 서치어드바이저 소유확인 값입니다. 둘 다 삭제하면 소유확인이 풀립니다.
+- `google10402e59d977cbbe.html`은 구글 서치 콘솔 소유확인 파일, `naver-site-verification` 메타태그는 네이버 서치어드바이저 소유확인 값입니다. 둘 다 삭제하면 소유확인이 풀립니다.
 
 ## 참고
 
