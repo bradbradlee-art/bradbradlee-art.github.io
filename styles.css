@@ -263,7 +263,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.28; let
   height: 0.14em; background: var(--accent-soft); z-index: -1;
 }
 .hero-lead {
-  max-width: 46ch;
+  max-width: 52ch;
   color: var(--paper-dim);
   font-size: clamp(15px, 1.7vw, 18px);
   line-height: 1.85;
@@ -1173,7 +1173,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.28; let
   .nav-toggle span:nth-child(3) { top: 25px; }
   .nav-toggle[aria-expanded="true"] span:nth-child(1),
   .nav-toggle[aria-expanded="true"] span:nth-child(3) { top: 19.5px; }
-  .nav { margin-top: 58px; }
+  .nav { margin-top: 64px; }
   .nav a { padding: 14px 0; font-size: 14.5px; }
 
   /* --- 히어로 --- */
