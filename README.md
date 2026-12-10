@@ -38,7 +38,7 @@ bplusfactory-site/
 
 | 바꾸고 싶은 것 | 위치 |
 | --- | --- |
-| 대표작 스틸 교체 | `assets/thumb-mirae-ep1.jpg` (대표작 영역, 03:50 장면), `assets/thumb-mirae-ep1-call.jpg` (카드 1, 10:00 장면) |
+| 대표작 스틸 교체 | `assets/thumb-mirae-ep1.jpg` (대표작 영역, 04:10 장면), `assets/thumb-mirae-ep1-call.jpg` (카드 1, 10:00 장면) |
 | 대표작 영상 교체 | `index.html`의 `<!-- FEATURED -->` 블록 — `data-video`에 유튜브 ID, `href`에 링크 |
 | 작업 카드 추가·수정 | `index.html`의 `<div class="work-grid">` 안 `<article class="work-card">` |
 | 작업 카드에 스틸 넣기 | `<div class="thumb thumb-photo">` 안에 `<img>` 추가 (지금은 카드 1만 사용) |
